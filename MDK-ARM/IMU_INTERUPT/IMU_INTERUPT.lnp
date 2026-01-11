@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"imu_interupt\startup_stm32f103xb.o"
+"imu_interupt\main.o"
+"imu_interupt\stm32f1xx_it.o"
+"imu_interupt\stm32f1xx_hal_msp.o"
+"imu_interupt\stm32f1xx_hal_gpio_ex.o"
+"imu_interupt\stm32f1xx_hal_uart.o"
+"imu_interupt\stm32f1xx_hal.o"
+"imu_interupt\stm32f1xx_hal_rcc.o"
+"imu_interupt\stm32f1xx_hal_rcc_ex.o"
+"imu_interupt\stm32f1xx_hal_gpio.o"
+"imu_interupt\stm32f1xx_hal_dma.o"
+"imu_interupt\stm32f1xx_hal_cortex.o"
+"imu_interupt\stm32f1xx_hal_pwr.o"
+"imu_interupt\stm32f1xx_hal_flash.o"
+"imu_interupt\stm32f1xx_hal_flash_ex.o"
+"imu_interupt\stm32f1xx_hal_exti.o"
+"imu_interupt\system_stm32f1xx.o"
+"imu_interupt\button.o"
+"imu_interupt\imu.o"
+"imu_interupt\recieve_data.o"
+--strict --scatter "IMU_INTERUPT\IMU_INTERUPT.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "IMU_INTERUPT.map" -o IMU_INTERUPT\IMU_INTERUPT.axf
